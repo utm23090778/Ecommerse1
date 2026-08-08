@@ -1,0 +1,196 @@
+/* ==========================================================================
+   PALETA DE COLORES - AZUL PERFORMANCE & REFACCIONES DE MOTOS
+   ========================================================================== */
+:root {
+  --primary-blue: #0f2b48;       /* Azul Noche Profundo */
+  --accent-blue: #0066cc;        /* Azul Eléctrico Performance */
+  --hover-blue: #004999;         /* Azul Oscuro Hover */
+  --light-blue-bg: #edf2f7;     /* Fondo Gris-Azulado Claro */
+  --card-bg: #ffffff;            /* Tarjetas */
+  --dark-text: #0f172a;          /* Texto principal */
+  --metallic-border: #cbd5e1;    /* Bordes metálicos */
+  --shadow-card: 0 8px 20px rgba(15, 43, 72, 0.12);
+  --shadow-hover: 0 12px 28px rgba(0, 102, 204, 0.25);
+}
+
+/* Base General */
+body {
+  background-color: var(--light-blue-bg) !important;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--dark-text);
+}
+
+/* Navbar / Menú Superior */
+nav.navbar {
+  background-color: var(--primary-blue) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+  border-bottom: 3px solid var(--accent-blue) !important;
+}
+
+.navbar .nav-link,
+.navbar-brand span {
+  color: #ffffff !important;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #38bdf8 !important; /* Azul Cielo */
+}
+
+/* Sidebar y Filtros */
+.category_list {
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--metallic-border);
+}
+
+.category_list p small {
+  color: var(--primary-blue) !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.category_list label {
+  display: block;
+  padding: 6px 10px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.category_list label:hover {
+  background-color: #e0f2fe;
+  color: var(--accent-blue);
+}
+
+.category_list input[type="checkbox"] {
+  accent-color: var(--accent-blue);
+  margin-right: 8px;
+}
+
+.form-floating input.form-control {
+  border: 1px solid var(--metallic-border);
+  border-radius: 8px;
+}
+
+.form-floating input.form-control:focus {
+  border-color: var(--accent-blue);
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.2);
+}
+
+/* Tarjetas de Refacciones (Product Cards) */
+.product-item {
+  margin-bottom: 24px;
+}
+
+.card.img-card-container {
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--card-bg);
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.card.img-card-container:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent-blue);
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  background-color: #f8fafc;
+  padding: 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.card-body {
+  padding: 16px;
+}
+
+.card-title {
+  color: var(--primary-blue) !important;
+  font-size: 15px;
+  font-weight: 700 !important;
+  margin-bottom: 6px;
+}
+
+.card-text {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+/* Precios */
+.card-body p span[id^="price-display"] {
+  color: var(--accent-blue) !important;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.card-body p span[id^="old-price-display"] {
+  color: #94a3b8 !important;
+}
+
+/* Botones de Carrito */
+.btn-danger,
+.btn-add-cart {
+  background-color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.btn-danger:hover,
+.btn-add-cart:hover {
+  background-color: var(--hover-blue) !important;
+  border-color: var(--hover-blue) !important;
+}
+
+.btn-outline-primary {
+  color: var(--accent-blue) !important;
+  border-color: var(--accent-blue) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--accent-blue) !important;
+  color: #ffffff !important;
+}
+
+/* Botón Flotante Carrito */
+.floating-button {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1000;
+}
+
+.floating-button a {
+  background-color: var(--primary-blue);
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(15, 43, 72, 0.4);
+  border: 2px solid var(--accent-blue);
+  display: flex;
+  align-items: center;
+}
+
+.floating-button a:hover {
+  background-color: var(--accent-blue);
+  color: #ffffff;
+}
